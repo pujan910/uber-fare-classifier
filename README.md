@@ -1,5 +1,7 @@
 # Uber Fare Classifier
 
+📅 **Spring 2026** (team class project) · tidied for GitHub in December 2026
+
 Will a ride be cheap, medium or expensive? This project predicts the fare category from the distance, the hour and the number of passengers, and compares five models.
 
 ## Result
